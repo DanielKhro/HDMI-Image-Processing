@@ -264,8 +264,8 @@ void DemoRun()
 			DemoGrayscaleFrame(
 					pFrames[videoCapt.curFrame],
 					pFrames[nextFrame],
-					videoCapt.timing.HActiveVideo,
-					videoCapt.timing.VActiveVideo,
+					videoCapt.timing.HActiveVideo, // Width
+					videoCapt.timing.VActiveVideo, // Height
 					DEMO_STRIDE
 			);
 
